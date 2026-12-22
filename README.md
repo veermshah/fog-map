@@ -1,5 +1,9 @@
 # Fog Map
 
+[![Fog Map demo](media/demo.gif)](media/demo.mp4)
+
+[Watch the 20-second demo](media/demo.mp4)
+
 **Live app:** https://fog-map-pi.vercel.app/ (Vercel, with the web analyzer)
 
 **Static mirror:** https://veermshah.github.io/fog-map/ (GitHub Pages, recorded run only)
